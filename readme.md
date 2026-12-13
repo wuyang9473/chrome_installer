@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-13 07:00:24
+> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-13 19:58:18
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -73,7 +73,7 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 |------|--------|----------|--------|------|
 | x86 | `161.0.8216.0` | 629.2 MB | `76740b46e892e5f7...` | [下载](https://dl.google.com/release2/chrome/imurxhxfk2nc3mds4uc55nfn3a_161.0.8216.0/161.0.8216.0_chrome_installer_uncompressed.exe) |
 | x64 | `161.0.8216.2` | 1.1 GB | `6ea55b95c6528f41...` | [下载](https://dl.google.com/release2/chrome/plmz65g7blbirnc2nk62rhpp7a_161.0.8216.2/161.0.8216.2_chrome_installer_uncompressed.exe) |
-| arm64 | `161.0.8216.0` | 701.95 MB | `01a79d7d341ac8c8...` | [下载](https://dl.google.com/release2/chrome/g4rby57a2cvg6wmj4o5kxi3p54_161.0.8216.0/161.0.8216.0_chrome_installer_uncompressed.exe) |
+| arm64 | `161.0.8216.3` | 988.23 MB | `5788c52e3bfe3e17...` | [下载](https://dl.google.com/release2/chrome/otwopgwnvc4t3d5insa3b7ajpi_161.0.8216.3/161.0.8216.3_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
@@ -81,7 +81,7 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 ```
 76740b46e892e5f7f2a534d3a55df8bf9e59c481eca9b14fadb72598672dc584  x86_161.0.8216.0
 6ea55b95c6528f41cbbbd9faee56d311d24171a9c9c8e32511506bd7a60d9a15  x64_161.0.8216.2
-01a79d7d341ac8c8884fee8d43a36aab528880c21c43ba3d6cb76a782c602785  arm64_161.0.8216.0
+5788c52e3bfe3e17b096057ecfe7ecf3012c44df22cf16ee78a2cfac59128cba  arm64_161.0.8216.3
 ```
 
 </details>
