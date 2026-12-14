@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-13 19:58:18
+> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-14 11:41:05
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
