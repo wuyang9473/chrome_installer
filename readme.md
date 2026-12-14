@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-14 11:41:05
+> 📝 Auto Update Chrome 159.0.8154.59 at 2026-12-15 04:28:35
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -71,17 +71,17 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `161.0.8216.0` | 629.2 MB | `76740b46e892e5f7...` | [下载](https://dl.google.com/release2/chrome/imurxhxfk2nc3mds4uc55nfn3a_161.0.8216.0/161.0.8216.0_chrome_installer_uncompressed.exe) |
-| x64 | `161.0.8216.2` | 1.1 GB | `6ea55b95c6528f41...` | [下载](https://dl.google.com/release2/chrome/plmz65g7blbirnc2nk62rhpp7a_161.0.8216.2/161.0.8216.2_chrome_installer_uncompressed.exe) |
-| arm64 | `161.0.8216.3` | 988.23 MB | `5788c52e3bfe3e17...` | [下载](https://dl.google.com/release2/chrome/otwopgwnvc4t3d5insa3b7ajpi_161.0.8216.3/161.0.8216.3_chrome_installer_uncompressed.exe) |
+| x86 | `161.0.8218.0` | 617.77 MB | `2f48db36ebb2068a...` | [下载](https://dl.google.com/release2/chrome/adxyw25xeatjkkwh7pw4xkqiqxpa_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe) |
+| x64 | `161.0.8218.0` | 742.13 MB | `ee7632f69ed4c055...` | [下载](https://dl.google.com/release2/chrome/acgknhmgdnlvcg3qrjomtkzc7k6q_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe) |
+| arm64 | `161.0.8218.0` | 693.77 MB | `17f0972bd7e0d95d...` | [下载](https://dl.google.com/release2/chrome/nzdpk7zzw4rkxvrbwaeuugzrza_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-76740b46e892e5f7f2a534d3a55df8bf9e59c481eca9b14fadb72598672dc584  x86_161.0.8216.0
-6ea55b95c6528f41cbbbd9faee56d311d24171a9c9c8e32511506bd7a60d9a15  x64_161.0.8216.2
-5788c52e3bfe3e17b096057ecfe7ecf3012c44df22cf16ee78a2cfac59128cba  arm64_161.0.8216.3
+2f48db36ebb2068a36e529d35b958cf7ce5a196689aea16b91858be8e6be50de  x86_161.0.8218.0
+ee7632f69ed4c05526aeca529ef0741c3e3f30547c1ccb7466c876651571f76e  x64_161.0.8218.0
+17f0972bd7e0d95d96740a7dc42acd92a895f23efff5222614613bbfedc9b447  arm64_161.0.8218.0
 ```
 
 </details>
