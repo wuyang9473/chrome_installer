@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.108 at 2026-12-16 15:37:39
+> 📝 Auto Update Chrome 159.0.8154.108 at 2026-12-17 02:40:55
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -33,17 +33,17 @@ a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  arm64_159.0.81
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `160.0.8195.19` | 616.15 MB | `e93b966cabfc9a85...` | [下载](https://dl.google.com/release2/chrome/acd3ftyelmx3l3b7yoi5c3nighxq_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe) |
-| x64 | `160.0.8195.19` | 745.91 MB | `280ebaaa1b4b73d9...` | [下载](https://dl.google.com/release2/chrome/d4wx7zgldfzqlp2zgsqlj5224m_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe) |
-| arm64 | `160.0.8195.19` | 693.57 MB | `792b6b0a8d695e2c...` | [下载](https://dl.google.com/release2/chrome/eegvzwig2x35gsfqgg7xusvztm_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe) |
+| x86 | `161.0.8219.4` | 617.28 MB | `de099d5d2476ed9f...` | [下载](https://dl.google.com/release2/chrome/acpdq26ziebsrnrianwpc3owjkia_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
+| x64 | `161.0.8219.4` | 742.79 MB | `8347776ac4eaecac...` | [下载](https://dl.google.com/release2/chrome/npnoc4jgic65yjjegs7ivcmjye_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
+| arm64 | `161.0.8219.4` | 695.01 MB | `001645c5252c9092...` | [下载](https://dl.google.com/release2/chrome/ac4r4cl7fo4pxdbwkytaj4qlbtza_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-e93b966cabfc9a85658b3e4630314517ae4efa435978c3c141744a5ca0dd13b7  x86_160.0.8195.19
-280ebaaa1b4b73d92ddf6cd4020c694fcbcbb4b0674c44293cb1495f53649a1b  x64_160.0.8195.19
-792b6b0a8d695e2cc3d63e183f2e0d2599baeef55559d87f648cb21a18c88a18  arm64_160.0.8195.19
+de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  x86_161.0.8219.4
+8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  x64_161.0.8219.4
+001645c5252c90927fd0c86827cba275ca1cac528dec5c4f58879e580d1c6255  arm64_161.0.8219.4
 ```
 
 </details>
@@ -71,17 +71,17 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `161.0.8219.8` | 617.3 MB | `2698a1db2a7bd077...` | [下载](https://dl.google.com/release2/chrome/hqjyeyztc6jz73dgtihny5zic4_161.0.8219.8/161.0.8219.8_chrome_installer_uncompressed.exe) |
-| x64 | `161.0.8219.8` | 742.81 MB | `13d00ff99529aa06...` | [下载](https://dl.google.com/release2/chrome/ad5buyykih3ip2cfr36lawudkdaq_161.0.8219.8/161.0.8219.8_chrome_installer_uncompressed.exe) |
-| arm64 | `161.0.8219.8` | 695.03 MB | `d2677b86a5932f22...` | [下载](https://dl.google.com/release2/chrome/adnbi7sxcylvxsoevp3m3ekohczq_161.0.8219.8/161.0.8219.8_chrome_installer_uncompressed.exe) |
+| x86 | `162.0.8220.0` | 617.75 MB | `1708261a7aac3d49...` | [下载](https://dl.google.com/release2/chrome/acq5lpyyk47tcry4lbh6ipqgkj2q_162.0.8220.0/162.0.8220.0_chrome_installer_uncompressed.exe) |
+| x64 | `162.0.8220.0` | 744.6 MB | `644323962a7bde53...` | [下载](https://dl.google.com/release2/chrome/adqqsdoxqii2xt6iocf4bbpcc44q_162.0.8220.0/162.0.8220.0_chrome_installer_uncompressed.exe) |
+| arm64 | `162.0.8220.0` | 696.33 MB | `f9528432184f2326...` | [下载](https://dl.google.com/release2/chrome/mfwvpuyiehhvxcl5dkgr5jbnm4_162.0.8220.0/162.0.8220.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-2698a1db2a7bd077be41d6aa21be8008103dff2f69b2c1ff296dd6f8ceff70a6  x86_161.0.8219.8
-13d00ff99529aa065bd48ce275d3d6a06df19bc67d0b735e1163b69947e04252  x64_161.0.8219.8
-d2677b86a5932f2245f819248a0baccec7b7c46a975d35c3b0db451c9c6d6f9d  arm64_161.0.8219.8
+1708261a7aac3d49e4b1f44be7f9d73c729bf72e0c7921cc826c1bd5a6a882f2  x86_162.0.8220.0
+644323962a7bde53d8f6208f468cd795b48e83f709937cd4cd71c13d78472996  x64_162.0.8220.0
+f9528432184f23264e6615412ef9e31cfc44bebb55219d41922922102989f725  arm64_162.0.8220.0
 ```
 
 </details>
