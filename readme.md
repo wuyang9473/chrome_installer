@@ -1,5 +1,5 @@
 # Google Chrome 离线安装包（请使用 7-Zip 解压）
-> 📝 Auto Update Chrome 159.0.8154.108 at 2026-12-18 02:55:50
+> 📝 Auto Update Chrome 159.0.8154.113 at 2026-12-18 06:40:55
 
 稳定版存档：[Chrome_installer](https://github.com/wuyangdaily/chrome_installer/releases)
 
@@ -14,17 +14,17 @@
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `159.0.8154.108` | 423.57 MB | `1d67f515c333b84a...` | [下载](https://dl.google.com/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
-| x64 | `159.0.8154.108` | 517.91 MB | `a011ce4370212db1...` | [下载](https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
-| arm64 | `159.0.8154.108` | 489.7 MB | `a115c172d07af47f...` | [下载](https://dl.google.com/release2/chrome/adbahxykd76asplplywvkqs6s5ga_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe) |
+| x86 | `159.0.8154.113` | 423.37 MB | `32d1b88b206344a7...` | [下载](https://dl.google.com/release2/chrome/acthc42zhiquf2n5l475c7ptb4qa_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe) |
+| x64 | `159.0.8154.113` | 518.21 MB | `4e16a0e8bc94b24c...` | [下载](https://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe) |
+| arm64 | `159.0.8154.113` | 489.73 MB | `ad25d1f425853cfd...` | [下载](https://dl.google.com/release2/chrome/ed7uwnnineuu2dyjwtsf7vvyay_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-1d67f515c333b84aedbd3c92971af6bc4841f2d0bc7302bcc6bf775c7880b85e  x86_159.0.8154.108
-a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  x64_159.0.8154.108
-a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  arm64_159.0.8154.108
+32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7  x86_159.0.8154.113
+4e16a0e8bc94b24c0218ddc69caf5cb1c053026f4d4249a242e65dc3e965137c  x64_159.0.8154.113
+ad25d1f425853cfda0d2ba64cb5e5232a53f9a43be977df20136c30618cf78d6  arm64_159.0.8154.113
 ```
 
 </details>
@@ -71,17 +71,17 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  x64_161.0.8212
 
 | 架构 | 版本号 | 文件大小 | SHA256 | 下载 |
 |------|--------|----------|--------|------|
-| x86 | `162.0.8222.0` | 425.43 MB | `295d8a8362f5f2d0...` | [下载](https://dl.google.com/release2/chrome/ac7ikk63r5phbf3mgjq5hzujnbdq_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe) |
-| x64 | `162.0.8222.0` | 745.15 MB | `d23e2e9431c8432f...` | [下载](https://dl.google.com/release2/chrome/dxvkdwfxvufzcjjon3yt5kzrhu_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe) |
-| arm64 | `162.0.8222.0` | 698.67 MB | `a91f891da7dc394d...` | [下载](https://dl.google.com/release2/chrome/adsql2xy3za2xzk25fm6ejpzxcxa_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe) |
+| x86 | `162.0.8223.0` | 427.38 MB | `fb1dc1ecee422966...` | [下载](https://dl.google.com/release2/chrome/jwfz3iczjkwebuf735c4z57diu_162.0.8223.0/162.0.8223.0_chrome_installer_uncompressed.exe) |
+| x64 | `162.0.8223.0` | 747.38 MB | `379788a9958082bd...` | [下载](https://dl.google.com/release2/chrome/aclkcarqhpq4c6wtsnnuhvvupueq_162.0.8223.0/162.0.8223.0_chrome_installer_uncompressed.exe) |
+| arm64 | `162.0.8223.0` | 699.18 MB | `a16eaa0d845028b1...` | [下载](https://dl.google.com/release2/chrome/aduu5ntrwsnbzsd5enm4pwe2bpgq_162.0.8223.0/162.0.8223.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256</summary>
 
 ```
-295d8a8362f5f2d0a66f86b69f828391356255bc0c8a8eda8185411efe9a64f1  x86_162.0.8222.0
-d23e2e9431c8432f8007e50d3bad88b35467fd06b1aafe33695d4182d3b7fec9  x64_162.0.8222.0
-a91f891da7dc394d904dd4edebdb4d740c5427c6b35ada580eac5c8908c73275  arm64_162.0.8222.0
+fb1dc1ecee4229668632c6d396f41033f020d4c43cd81b674a06fc3283824cd7  x86_162.0.8223.0
+379788a9958082bd5f737c8e580b0aa457ae451f91f77bb95ec800049fa1d423  x64_162.0.8223.0
+a16eaa0d845028b1eea149932d4c59833efafb4a1e3c6c12d55c141a87100f0d  arm64_162.0.8223.0
 ```
 
 </details>
